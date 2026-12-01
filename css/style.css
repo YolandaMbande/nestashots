@@ -3160,17 +3160,7 @@ nav ul li a:hover::after {
   }
 
 
-  /* Big NESTASHOTS word */
-
-  .footer-signature {
-    font-size: 16vw;
-
-    line-height: 0.8;
-    letter-spacing: -2px;
-
-    white-space: nowrap;
-  }
-
+  
 
   /* Footer bottom */
 
@@ -3689,4 +3679,181 @@ nav.desktop-nav.scrolled ul li a {
 
 nav.desktop-nav.scrolled ul li a::after {
   background-color: #1b1a1a;
+}
+
+/* ==========================================================
+   MOBILE-ONLY UI REFINEMENTS — Nestashots
+   Desktop styles remain untouched.
+========================================================== */
+@media (max-width: 600px) {
+  /* Use a separate, portrait-friendly welcome image on phones.
+     Desktop keeps the existing ../img/1.jpg image. */
+  .hero {
+    background-image: url('../img/birthdays/2.jfif') !important;
+    background-position: center center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+  }
+
+  /* Transparent mobile navbar */
+  .editorial-nav {
+    background: transparent !important;
+    border-bottom: 0 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  /* Hero copy sits lower, like the desktop composition */
+  .hero {
+    justify-content: flex-end !important;
+    padding-bottom: 22px !important;
+  }
+
+  .hero-content {
+    margin-bottom: 0 !important;
+    transform: none !important;
+  }
+
+  /* More refined, varied-length menu lines */
+  .menu-toggle {
+    gap: 6px !important;
+  }
+
+  .menu-toggle span {
+    height: 1px !important;
+    width: 25px !important;
+  }
+
+  .menu-toggle span:first-child {
+    width: 25px !important;
+    align-self: flex-end;
+  }
+
+  .menu-toggle span:nth-child(2) {
+    width: 17px !important;
+    align-self: flex-end;
+  }
+
+  .menu-toggle span:last-child {
+    width: 21px !important;
+    align-self: flex-end;
+  }
+
+  /* Transparent / softly blurred side panel */
+  .side-menu {
+    background: rgba(247, 245, 241, 0.78) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(140%) !important;
+    backdrop-filter: blur(18px) saturate(140%) !important;
+    border-left: 1px solid rgba(255, 255, 255, 0.35) !important;
+  }
+}
+
+/* ==========================================================
+   MOBILE NAV — COLOUR + EDITORIAL MENU POLISH
+========================================================== */
+@media (max-width: 600px) {
+  /* Bright, distinct menu-toggle lines that stay visible over photos */
+  .menu-toggle span {
+    height: 2px !important;
+    border-radius: 999px !important;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.28) !important;
+  }
+
+  .menu-toggle span:first-child {
+    background: #ff5b70 !important;
+    width: 26px !important;
+  }
+
+  .menu-toggle span:nth-child(2) {
+    background: #ffd166 !important;
+    width: 18px !important;
+  }
+
+  .menu-toggle span:last-child {
+    background: #55d6be !important;
+    width: 22px !important;
+  }
+
+  /* Give the open menu a more designed, editorial feel */
+  .side-menu {
+    background: rgba(250, 248, 244, 0.91) !important;
+    border-left: 1px solid rgba(255, 255, 255, 0.6) !important;
+    padding: 105px 34px 30px !important;
+  }
+
+  .side-menu-header {
+    padding-bottom: 18px !important;
+    border-bottom: 1px solid rgba(55, 50, 45, 0.18) !important;
+  }
+
+  .menu-eyebrow {
+    margin-bottom: 24px !important;
+    color: #77716a !important;
+  }
+
+  .side-menu-links {
+    gap: 7px !important;
+    width: 100% !important;
+  }
+
+  .side-menu-links li {
+    width: 100% !important;
+  }
+
+  .side-menu-links a {
+    position: relative !important;
+    display: flex !important;
+    width: 100% !important;
+    align-items: baseline !important;
+    justify-content: space-between !important;
+    gap: 16px !important;
+    padding: 8px 0 13px !important;
+    color: #292724 !important;
+    font-size: clamp(38px, 11vw, 54px) !important;
+    line-height: 1 !important;
+    transform: none !important;
+  }
+
+  /* Fine coloured rules under each menu option */
+  .side-menu-links a::after {
+    content: '' !important;
+    position: absolute !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    height: 1px !important;
+    background: rgba(41, 39, 36, 0.18) !important;
+    transform: scaleX(1) !important;
+    transform-origin: left !important;
+    transition: height 0.25s ease, background 0.25s ease !important;
+  }
+
+  .side-menu-links li:nth-child(1) a::after { background: #ff5b70 !important; }
+  .side-menu-links li:nth-child(2) a::after { background: #e7b84b !important; }
+  .side-menu-links li:nth-child(3) a::after { background: #55b9a6 !important; }
+  .side-menu-links li:nth-child(4) a::after { background: #8c79d6 !important; }
+  .side-menu-links li:nth-child(5) a::after { background: #e58b4c !important; }
+  .side-menu-links li:nth-child(6) a::after { background: #6b9ed8 !important; }
+
+  .side-menu-links a:hover::after,
+  .side-menu-links a:focus-visible::after {
+    height: 2px !important;
+  }
+
+  .side-menu-links a:hover {
+    transform: translateX(4px) !important;
+  }
+
+  .side-menu-links sup {
+    margin-top: 0 !important;
+    color: #77716a !important;
+    font-size: 9px !important;
+    letter-spacing: 1px !important;
+  }
+
+  .side-menu-footer {
+    border-top: 1px solid rgba(55, 50, 45, 0.18) !important;
+    padding-top: 18px !important;
+  }
 }

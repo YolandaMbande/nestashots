@@ -842,3 +842,392 @@ legend span {
 
     color: #1d1d1b;
 }
+
+
+/* ==========================================
+   CONTACT PAGE — RESPONSIVE STYLES
+   Desktop design remains unchanged.
+========================================== */
+
+
+/* TABLETS */
+@media (max-width: 900px) {
+
+    /* Hero */
+    .contact-hero {
+        min-height: 65vh;
+        padding: 130px 7% 60px;
+    }
+
+    .contact-hero h1 {
+        font-size: clamp(3.5rem, 8vw, 5.5rem);
+    }
+
+    /* Main layout */
+    .contact-page {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding: 90px 7% 100px;
+    }
+
+    .contact-side {
+        position: static;
+    }
+
+    .contact-side h2 {
+        font-size: 4rem;
+        margin-bottom: 30px;
+    }
+
+    .direct-contact {
+        max-width: 100%;
+    }
+
+    .contact-note {
+        max-width: 550px;
+        margin-top: 35px;
+    }
+
+    /* Form */
+    .booking-form {
+        padding: 45px;
+    }
+
+    .form-intro {
+        margin-bottom: 45px;
+    }
+
+    /* Closing */
+    .contact-closing {
+        padding: 100px 7%;
+    }
+}
+
+
+/* PHONES */
+@media (max-width: 600px) {
+
+     body {
+        background-color: #fff;
+    }
+
+    .booking-form {
+        background-color:#f7ebdc
+    }
+
+    /* Hero */
+    .contact-hero {
+        min-height: 85vh;
+        min-height: 85svh;
+
+        padding: 120px 7% 45px;
+
+        align-items: flex-end;
+    }
+
+    .contact-hero-bg {
+        object-position: center center;
+    }
+
+    .contact-hero::before {
+        background:
+            linear-gradient(
+                to top,
+                rgba(0, 0, 0, 0.85) 0%,
+                rgba(0, 0, 0, 0.48) 48%,
+                rgba(0, 0, 0, 0.08) 100%
+            );
+    }
+
+    .contact-hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .contact-eyebrow {
+        gap: 10px;
+        margin-bottom: 20px;
+        font-size: 0.62rem;
+        letter-spacing: 2px;
+    }
+
+    .contact-eyebrow::before {
+        width: 25px;
+    }
+
+    .contact-hero h1 {
+        font-size: clamp(3.2rem, 12vw, 4.5rem);
+        line-height: 0.95;
+        margin-bottom: 22px;
+    }
+
+    .contact-hero-content > p {
+        max-width: 100%;
+        font-size: 0.88rem;
+        line-height: 1.75;
+    }
+
+    .contact-scroll {
+        margin-top: 28px;
+        font-size: 0.65rem;
+        letter-spacing: 0.15em;
+    }
+
+
+    /* Main section */
+    .contact-page {
+        display: flex;
+        flex-direction: column;
+        gap: 45px;
+
+        width: 100%;
+        max-width: 100%;
+
+        padding: 75px 7% 85px;
+        box-sizing: border-box;
+    }
+
+    /* Contact information */
+    .contact-side {
+        position: static;
+        width: 100%;
+    }
+
+    .contact-side h2 {
+        font-size: clamp(3rem, 11vw, 4rem);
+        line-height: 0.95;
+        margin-bottom: 28px;
+    }
+
+    .direct-contact {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .direct-contact a {
+        gap: 12px;
+        padding: 18px 0;
+        font-size: 0.78rem;
+        overflow-wrap: anywhere;
+    }
+
+    .direct-contact a span {
+        flex-shrink: 0;
+        font-size: 0.58rem;
+        letter-spacing: 1.3px;
+    }
+
+    .contact-note {
+        grid-template-columns: 25px 1fr;
+        gap: 14px;
+        max-width: 100%;
+        margin-top: 35px;
+    }
+
+    .note-number {
+        font-size: 0.85rem;
+    }
+
+    .contact-note p {
+        font-size: 1.12rem;
+        line-height: 1.5;
+    }
+
+
+    /* Booking form */
+    .booking-form {
+        width: 100%;
+        padding: 30px 22px;
+        box-sizing: border-box;
+    }
+
+    .form-intro {
+        margin-bottom: 40px;
+    }
+
+    .form-intro > span {
+        font-size: 0.62rem;
+        letter-spacing: 2px;
+    }
+
+    .form-intro h2 {
+        font-size: 2.5rem;
+        line-height: 1;
+    }
+
+    .form-intro p {
+        font-size: 0.82rem;
+        line-height: 1.75;
+    }
+
+
+    /* Form sections */
+    fieldset {
+        margin-bottom: 45px;
+        min-width: 0;
+    }
+
+    legend {
+        gap: 12px;
+        margin-bottom: 25px;
+        padding-bottom: 13px;
+        font-size: 1.45rem;
+        line-height: 1.2;
+    }
+
+    legend span {
+        font-size: 0.55rem;
+        flex-shrink: 0;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+
+    .event-grid {
+        margin-top: 28px;
+    }
+
+    .form-field.full-width {
+        grid-column: auto;
+    }
+
+
+    /* Labels and inputs */
+    .form-field label,
+    .field-label {
+        margin-bottom: 10px;
+        font-size: 0.62rem;
+        letter-spacing: 1.2px;
+    }
+
+    .booking-form input[type="text"],
+    .booking-form input[type="email"],
+    .booking-form input[type="tel"],
+    .booking-form input[type="date"],
+    .booking-form input[type="number"],
+    .booking-form textarea {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+
+        padding: 12px 0;
+
+        font-size: 16px;
+    }
+
+    .booking-form textarea {
+        min-height: 120px;
+    }
+
+
+    /* Occasion chips */
+    .chip-group {
+        gap: 9px;
+    }
+
+    .chip span {
+        padding: 11px 14px;
+        font-size: 0.72rem;
+    }
+
+
+    /* Quotation checkbox */
+    .quotation-check {
+        align-items: flex-start;
+        gap: 11px;
+        margin-top: 25px;
+        font-size: 0.75rem;
+        line-height: 1.6;
+    }
+
+    .custom-checkbox {
+        margin-top: 2px;
+    }
+
+
+    /* Submit */
+    .form-submit {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 22px;
+    }
+
+    .form-submit button[type="submit"] {
+        width: 100%;
+        padding: 16px 20px;
+        font-size: 0.68rem;
+    }
+
+    .email-link {
+        align-self: flex-start;
+        font-size: 0.65rem;
+    }
+
+    .form-note {
+        font-size: 0.67rem;
+        line-height: 1.7;
+        margin-top: 22px;
+    }
+
+
+    /* Closing section */
+    .contact-closing {
+        padding: 85px 7%;
+    }
+
+    .contact-closing > span {
+        margin-bottom: 22px;
+        font-size: 0.62rem;
+        letter-spacing: 2px;
+    }
+
+    .contact-closing p {
+        font-size: clamp(2.7rem, 11vw, 4rem);
+        line-height: 1;
+        margin-bottom: 35px;
+    }
+
+    .contact-closing a {
+        padding: 13px 22px;
+        font-size: 0.68rem;
+        letter-spacing: 0.15em;
+    }
+}
+
+
+/* SMALL PHONES */
+@media (max-width: 380px) {
+
+    .contact-hero h1 {
+        font-size: 3rem;
+    }
+
+    .contact-page {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .booking-form {
+        padding: 26px 17px;
+    }
+
+    .form-intro h2 {
+        font-size: 2.2rem;
+    }
+
+    legend {
+        font-size: 1.3rem;
+        gap: 9px;
+    }
+
+    .chip span {
+        padding: 10px 12px;
+        font-size: 0.68rem;
+    }
+
+    .contact-closing p {
+        font-size: 2.6rem;
+    }
+}
